@@ -1,0 +1,3 @@
+# config.py
+
+WOLFRAMALPHA_APP_ID = "PHEA5QEG5V"  

@@ -1,0 +1,10 @@
+
+## Technologies
+
+| Technology       | Purpose                                 |
+|-----------------|-----------------------------------------|
+| Python          | Core programming language                |
+| SpeechRecognition | Capturing and interpreting voice commands |
+| pyttsx3         | Text-to-speech output                     |
+| WolframAlpha API | Answers general knowledge questions     |
+| requests        | Fetch weather information from API       |
